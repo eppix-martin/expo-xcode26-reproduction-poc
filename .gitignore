@@ -1,0 +1,42 @@
+# Expo POC - Git Ignore
+
+# IMPORTANT: We KEEP the ios/ directory to demonstrate the bug!
+# The bug is IN the generated Xcode project files, so we need to commit them.
+
+# Node modules
+expo-xcode26-repro/node_modules/
+expo-xcode26-repro/.expo/
+expo-xcode26-repro/.expo-shared/
+
+# iOS build artifacts ONLY (but KEEP the generated project to show the bug!)
+expo-xcode26-repro/ios/build/
+expo-xcode26-repro/ios/Pods/
+expo-xcode26-repro/ios/.xcode.env.local
+expo-xcode26-repro/ios/Podfile.lock
+expo-xcode26-repro/ios/DerivedData/
+
+# macOS
+.DS_Store
+expo-xcode26-repro/.DS_Store
+
+# Logs
+expo-xcode26-repro/npm-debug.log*
+expo-xcode26-repro/yarn-debug.log*
+expo-xcode26-repro/yarn-error.log*
+*.log
+
+# Environment
+expo-xcode26-repro/.env.local
+expo-xcode26-repro/.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Internal files (not for public repo)
+GITHUB_ISSUE.md
+NEXT_STEPS.md
+STATUS.md
